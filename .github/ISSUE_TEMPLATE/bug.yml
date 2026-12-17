@@ -7,7 +7,7 @@ body:
     attributes:
       label: Page
       description: The link of the page where it happens.
-      placeholder: https://openstore.pfay.workers.dev/…
+      placeholder: https://openstore.cc.cd/…
   - type: textarea
     id: what
     attributes:

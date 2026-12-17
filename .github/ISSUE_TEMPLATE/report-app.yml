@@ -11,7 +11,7 @@ body:
     attributes:
       label: App
       description: The link of the app's page on OpenStore.
-      placeholder: https://openstore.pfay.workers.dev/app/…
+      placeholder: https://openstore.cc.cd/app/…
     validations:
       required: true
   - type: dropdown
